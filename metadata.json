@@ -1,0 +1,6 @@
+{
+  "name": "Baturraden Paradise",
+  "description": "Premium Nature Tour, Adventure, Gathering, and Documentation services in Baturraden, Banyumas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
